@@ -13,7 +13,7 @@ from datetime import datetime, timedelta
 import warnings
 warnings.filterwarnings("ignore")
 
-from vayusurya_model_1 import VayuSuryaForecaster, REGION_PROFILES, CLUSTER_GROUPS
+from vayusurya_model_ import VayuSuryaForecaster, REGION_PROFILES, CLUSTER_GROUPS
 
 # ─── Page Config ─────────────────────────────────────────────────────────────
 st.set_page_config(
