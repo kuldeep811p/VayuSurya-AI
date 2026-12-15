@@ -2,6 +2,8 @@
 ### AI-Based Renewable Generation Forecasting System
 **AI for Bharat Hackathon — Theme 10 | KREDL / KSPDCL Karnataka**
 
+🚀 **Live App:** [Try VayuSurya AI](https://vayusurya-ai.streamlit.app/)
+
 ---
 
 > **VayuSurya** = *Vayu (Wind) + Surya (Sun)*
