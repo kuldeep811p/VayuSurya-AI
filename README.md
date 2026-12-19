@@ -1,8 +1,9 @@
 # 🌤️ VayuSurya AI
-### AI-Based Renewable Generation Forecasting System
+### Explainable Solar & Wind Generation Forecasting Prototype
 **AI for Bharat Hackathon — Theme 10 | KREDL / KSPDCL Karnataka**
 
-🚀 **Live App:** [Try VayuSurya AI](https://vayusurya-ai.streamlit.app/)
+🚀 **Live App:** [Try VayuSurya AI](https://vayusurya-ai.streamlit.app/)  
+📹 **Demo:** [Watch the project walkthrough](https://drive.google.com/drive/folders/1gwfkx_i0bL2WvbnUKus_esolI--eOBEO?usp=sharing)
 
 ---
 
@@ -18,6 +19,10 @@ Click the link above to watch the complete demonstration of the application.The 
 
 
 ---
+
+## 🖼️ System Architecture
+
+![VayuSurya AI system architecture](architecture_diagram.jpeg)
 
 ## 👥 Team
 
@@ -73,7 +78,7 @@ Karnataka has significant solar and wind capacity, but renewable generation is i
 - ❌ Over-reliance on backup (thermal) sources
 - ❌ Grid imbalance and curtailment
 
-**KREDL / KSPDCL need reliable, explainable forecasts at plant and cluster levels.**
+**The project explores how KREDL / KSPDCL could benefit from reliable, explainable forecasts at plant and cluster levels.**
 
 ---
 
@@ -173,7 +178,7 @@ VayuSurya AI is a **forecasting layer** that works alongside existing systems wi
 
 ## 📊 Evaluation Metrics
 
-- RMSE improvement over persistence baseline: **~20–38%**
+- RMSE improvement over persistence baseline: **~20–38%** (project-reported result on the demonstration setup)
 - Coverage probability of P10–P90 band: **~80%**
 - Operational alert accuracy: **High uncertainty flagging at >20% threshold**
 
@@ -197,6 +202,12 @@ VayuSurya AI is a **forecasting layer** that works alongside existing systems wi
 - **Phase 2**: Real weather API integration (IMD/OpenWeatherMap), REST API endpoint
 - **Phase 3**: LSTM/XGBoost hybrid model, automated retraining pipeline
 - **Phase 4**: Production deployment on KREDL's secure cloud with 99.5% SLA
+
+---
+
+## ⚠️ Scope & Limitations
+
+This is a hackathon/educational prototype. It uses synthetic or masked data and is not connected to live grid operations. Forecast metrics and regional capacities are demonstration values, not independently validated operational results. Real deployment would require authorized plant data, rigorous validation, and secure integration.
 
 ---
 
