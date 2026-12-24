@@ -1,9 +1,11 @@
-# 🌤️ VayuSurya AI
-### Explainable Solar & Wind Generation Forecasting Prototype
-**AI for Bharat Hackathon — Theme 10 | KREDL / KSPDCL Karnataka**
+# VayuSurya AI
 
-🚀 **Live App:** [Try VayuSurya AI](https://vayusurya-ai.streamlit.app/)  
-📹 **Demo:** [Watch the project walkthrough](https://drive.google.com/drive/folders/1gwfkx_i0bL2WvbnUKus_esolI--eOBEO?usp=sharing)
+**Explainable solar and wind power forecasting prototype**  
+Built for **AI for Bharat Hackathon 2026 — Theme 10**.
+
+[Open the live Streamlit app](https://vayusurya-ai.streamlit.app/) · [Watch the project walkthrough](https://drive.google.com/drive/folders/1gwfkx_i0bL2WvbnUKus_esolI--eOBEO?usp=sharing)
+
+VayuSurya explores how renewable-energy operators can forecast solar and wind generation with uncertainty ranges and interpretable feature drivers. It is a demonstration prototype built around synthetic or masked data, not a live grid-control system.
 
 ---
 
@@ -12,15 +14,13 @@
 
 ---
 
-# 📹 Demo Video (5 minutes)
-**Google Drive Link:** ( https://drive.google.com/drive/folders/1gwfkx_i0bL2WvbnUKus_esolI--eOBEO?usp=sharing )
+## Demo and architecture
 
-Click the link above to watch the complete demonstration of the application.The video demonstrates the live app, forecast generation, weather override, SHAP explainability, and data export features.
+The walkthrough covers forecast generation, weather overrides, explainability, and data export.
 
+![VayuSurya AI system architecture](architecture_diagram.jpeg)
 
 ---
-
-## 🖼️ System Architecture
 
 ![VayuSurya AI system architecture](architecture_diagram.jpeg)
 
